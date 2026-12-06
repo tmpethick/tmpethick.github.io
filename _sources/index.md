@@ -1,11 +1,13 @@
 # Short bio
 
-I am interested in understanding the structure underlying deep learning models and use this to build algorithms that learn efficiently and robustly. Of particular importance to me is how to make these systems learn continuously under changed environments and in multi-agent settings. In my work, I am typically on the look-out for where and why training instabilities occur, since these often help identify the barriers to both efficiency and robustness.
+I am interested in developing predictive theory for deep learning and have some hope that it is possible. Current interests include:
 
-I strongly believe that deep learning does not need to be an art, but that it can be made into a scientific discipline through both theoretical and empirical work. Interestingly, in recent years we have seen a closing of the theory-practice gap in optimization for deep learning that is slowly leading to a unification across both training paradigms and model families such as RNNs, GANs, Transformers, and diffusion models. These developments leave many opportunities, which I am excited to explore and exploit.
+- Non-Euclidean methods
+- Fixed points
+- Multiplayer games
+- Robustness
 
-I received my PhD from EPFL under Prof. Volkan Cevher, where I was broadly interested in optimization for machine learning with a focus on stable training of deep learning models.
-During my studies, I interned with Amazon and ETH Zürich.
+I am a Postdoc at Harvard with [Prof. Sham Kakade](https://shamulent.github.io/) with my PhD from EPFL under [Prof. Volkan Cevher](https://people.epfl.ch/volkan.cevher). During my studies, I interned with Amazon and ETH Zürich.
 
 
 [lions]: https://lions.epfl.ch/
